@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>🎁 Pistas de la sorpresa 🎁</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ====== AMBIENT BACKGROUND ====== -->
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+        <div class="ambient-orb orb-3"></div>
+    </div>
+
+    <!-- ====== FLOATING PARTICLES ====== -->
+    <div class="particles-container" id="particles" aria-hidden="true"></div>
+
+    <!-- ====== HERO SECTION ====== -->
+    <section class="hero" id="hero">
+        <div class="hero-gift" aria-hidden="true">🎁</div>
+        <h1 class="hero-title">Pistas de la sorpresa</h1>
+        <p class="hero-subtitle">✨ Aquí tienes unas poquitas ✨</p>
+        <p class="hero-desc">
+            No puedo decirte más, aquí lo tienes todo. ¿Podrás descifrarlo?
+        </p>
+        <div class="scroll-arrow" aria-hidden="true">↓</div>
+    </section>
+
+    <!-- ====== DIVIDER ====== -->
+    <div class="section-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-icon">💖</span>
+        <span class="divider-line"></span>
+    </div>
+
+    <!-- ====== CLUES SECTION ====== -->
+    <section class="section" id="pistas-section">
+        <div class="section-header reveal">
+            <span class="section-label">¡Vamos!</span>
+            <h2 class="section-title">5 pistas claras</h2>
+        </div>
+
+        <div class="timeline" id="timeline">
+
+            <!-- ═══════════════════════════════════
+                 PISTA 1
+                 Cambia la imagen, emoji, título y texto
+                 ═══════════════════════════════════ -->
+            <div class="timeline-item" data-pista="0">
+                <div class="timeline-dot"></div>
+                <div class="pista-card" onclick="abrirPista(0)">
+                    <div class="pista-img-wrap">
+                        <!-- Pon aquí tu foto: <img src="tu-foto.jpg" alt="Pista 1"> -->
+                        <!-- Mientras tanto, se muestra un placeholder: -->
+                        <img src="img/postiguet.jpg" alt="Pista 1">
+                        <span class="pista-badge">1</span>
+                        <span class="pista-img-emoji">🌊</span>
+                    </div>
+                    <div class="pista-body">
+                        <h3 class="pista-title">Primera Pista</h3>
+                        <p class="pista-text">Al cor de la terreta...</p>
+                        <button class="pista-btn" type="button">
+                            Descubrir <span class="pista-btn-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════════════════════════════
+                 PISTA 2
+                 ═══════════════════════════════════ -->
+            <div class="timeline-item" data-pista="1">
+                <div class="timeline-dot"></div>
+                <div class="pista-card" onclick="abrirPista(1)">
+                    <div class="pista-img-wrap">
+                        <img src="img/faysal-postiguet.jpg" alt="Pista 2" loading="lazy">
+                        <span class="pista-badge">2</span>
+                        <span class="pista-img-emoji">🌄</span>
+                    </div>
+                    <div class="pista-body">
+                        <h3 class="pista-title">Segunda Pista</h3>
+                        <p class="pista-text">Hay cosas que vuelan, por ejemplo, un disco (mis discos)</p>
+                        <button class="pista-btn" type="button">
+                            Descubrir <span class="pista-btn-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════════════════════════════
+                 PISTA 3
+                 ═══════════════════════════════════ -->
+            <div class="timeline-item" data-pista="2">
+                <div class="timeline-dot"></div>
+                <div class="pista-card" onclick="abrirPista(2)">
+                    <div class="pista-img-wrap">
+                        <img src="img/bella.jpg" alt="Pista 3">
+                        <span class="pista-badge">3</span>
+                        <span class="pista-img-emoji">🏔️</span>
+                    </div>
+                    <div class="pista-body">
+                        <h3 class="pista-title">Tercera Pista</h3>
+                        <p class="pista-text">Uy, ¿esto que es?</p>
+                        <button class="pista-btn" type="button">
+                            Descubrir <span class="pista-btn-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════════════════════════════
+                 PISTA 4
+                 ═══════════════════════════════════ -->
+            <div class="timeline-item" data-pista="3">
+                <div class="timeline-dot"></div>
+                <div class="pista-card" onclick="abrirPista(3)">
+                    <div class="pista-img-wrap">
+                        <img src="img/kinder-bueno.jpg" alt="Pista 4" loading="lazy">
+                        <span class="pista-badge">4</span>
+                        <span class="pista-img-emoji">🌙</span>
+                    </div>
+                    <div class="pista-body">
+                        <h3 class="pista-title">Cuarta Pista</h3>
+                        <p class="pista-text">¿Alguna cosa que añadir?</p>
+                        <button class="pista-btn" type="button">
+                            Descubrir <span class="pista-btn-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════════════════════════════
+                 PISTA 5
+                 ═══════════════════════════════════ -->
+            <div class="timeline-item" data-pista="4">
+                <div class="timeline-dot"></div>
+                <div class="pista-card" onclick="abrirPista(4)">
+                    <div class="pista-img-wrap">
+                        <img src="img/velas.jpg" alt="Pista 5" loading="lazy">
+                        <span class="pista-badge">5</span>
+                        <span class="pista-img-emoji">🌺</span>
+                    </div>
+                    <div class="pista-body">
+                        <h3 class="pista-title">Quinta Pista</h3>
+                        <p class="pista-text">¿Dieciséis años o dieciséis velas?</p>
+                        <button class="pista-btn" type="button">
+                            Descubrir <span class="pista-btn-icon">→</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══════════════════════════════════
+                 PISTA 6 (FINAL)
+                 ═══════════════════════════════════ -->
+            <div class="timeline-item" data-pista="5">
+                <div class="timeline-dot"></div>
+                <div class="pista-card" onclick="abrirPista(5)">
+                    <div class="pista-img-wrap">
+                        <img src="img/lilo.jpg" alt="Pista Final" loading="lazy">
+                        <span class="pista-badge">✦</span>
+                        <span class="pista-img-emoji">🎉</span>
+                    </div>
+                    <div class="pista-body">
+                        <h3 class="pista-title">LA ÚLTIMA</h3>
+                        <p class="pista-text">No hay más pistas</p>
+                        <button class="pista-btn" type="button">
+                            ¡Descubrir! <span class="pista-btn-icon">🎊</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="site-footer">
+        <div class="footer-hearts" aria-hidden="true">❤️ ❤️ ❤️</div>
+        <p class="footer-text">Hecha con amor y muchas sorpresas 💛</p>
+        <p class="footer-signature">Con todo mi cariño</p>
+        <p class="footer-sub">✨ Cada pista es un paso más cerca de la sorpresa ✨</p>
+    </footer>
+
+    <!-- ====== MODAL ====== -->
+    <div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-card">
+            <button class="modal-close" onclick="cerrarModal()" aria-label="Cerrar">✕</button>
+            <img class="modal-img" id="modalImg" src="" alt="">
+            <div class="modal-body">
+                <div class="modal-emoji" id="modalEmoji"></div>
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <div class="modal-divider"></div>
+                <p class="modal-text" id="modalText"></p>
+
+                <!-- SPOTIFY-STYLE PLAYER -->
+                <div class="music-player" id="musicPlayer">
+                    <div class="player-header">
+                        <span>🎵</span>
+                        <span class="player-title">Reproduciendo</span>
+                    </div>
+                    <div class="player-song">Misterio</div>
+                    <div class="player-controls">
+                        <button class="control-btn" id="prevBtn" title="Anterior">⏮</button>
+                        <button class="control-btn play" id="playBtn" title="Reproducir/Pausar">▶</button>
+                        <button class="control-btn" id="nextBtn" title="Siguiente">⏭</button>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progressBarAudio">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="progress-time">
+                            <span id="currentTime">0:00</span>
+                            <span id="duration">0:00</span>
+                        </div>
+                    </div>
+                    <div class="volume-control">
+                        <span style="font-size: 14px;">🔊</span>
+                        <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="70"
+                            title="Volumen">
+                    </div>
+                </div>
+                <!-- END PLAYER -->
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ====== CONFETTI ====== -->
+    <div class="confetti-container" id="confetti" aria-hidden="true"></div>
+
+    <!-- ====== PROGRESS TRACKER ====== -->
+    <div class="progress-wrap" id="progressBar" aria-label="Progreso de pistas"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
